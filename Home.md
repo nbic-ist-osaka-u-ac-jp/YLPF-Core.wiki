@@ -1,4 +1,4 @@
-Welcome to the YLPF wiki!
+YLPF Core Wiki へようこそ!
 
 * [[動作環境|Environments]]
 * [[インストール方法|Installation]]
